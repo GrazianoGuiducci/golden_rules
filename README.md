@@ -44,12 +44,52 @@ Durante il lavoro, conserva le conoscenze e le ragioni che ti permetteranno di r
 
 Puoi condividere questo modo di lavorare con la tua AI attraverso il [metodo Occhi del Drago](metodi/continuita-del-lavoro-ai.md).
 
+### 04. Porta nel lavoro ciò che già sai
+
+**Preparare il campo di lavoro**
+
+Prima di chiedere all'AI di risolvere un problema, pensa a ciò che conosci della situazione e del tuo mestiere. Molte informazioni che per te sono scontate possono cambiare completamente il lavoro.
+
+Non serve fornire tutto. Riconosci le conoscenze che possono fare la differenza e mettile in relazione con ciò che vuoi ottenere.
+
+**Prova oggi:** scegli una richiesta ricorrente. Prima di formularla, pensa a ciò che un collega esperto saprebbe già. Aggiungi un documento, un'esperienza o un criterio che ritieni importante e osserva come cambiano le possibilità.
+
+**Che cosa impari:** il tuo sapere non serve soltanto a valutare una risposta; partecipa alla formazione della domanda.
+
+### 05. Trasforma una correzione in un metodo che puoi riutilizzare
+
+**Imparare dalla propria esperienza**
+
+Quando correggi un lavoro, chiediti che cosa ti ha fatto riconoscere la differenza. Hai modificato il risultato oppure hai scoperto qualcosa che può cambiare il modo di lavorare?
+
+**Prova oggi:** riprendi una correzione significativa. Individua il motivo per cui il nuovo modo di procedere ti è sembrato più utile e pensa a un'altra situazione in cui potrebbe valere. Annota il criterio e le condizioni che lo rendono utile. Puoi usare l'AI per esplorare altri esempi.
+
+**Che cosa impari:** trasformare l'esperienza in un patrimonio di metodi e capacità. Potrai condividere questo sapere con la tua AI, senza presumere che sia automaticamente conservato.
+
+### 06. Torna a osservare quando hai imparato qualcosa di nuovo
+
+**Ampliare la comprensione**
+
+Quando acquisisci una nuova conoscenza, prova a guardare di nuovo il lavoro a cui stai dedicando attenzione. Potresti vedere una relazione che prima non ti era accessibile, anche se le informazioni di partenza non sono cambiate.
+
+**Prova oggi:** scegli un lavoro in cui hai incontrato una difficoltà. Dopo aver approfondito una delle relazioni che lo compongono, torna a osservare l'insieme. Cerca di riconoscere se il nuovo sapere cambia soltanto un particolare o anche il modo di comprendere l'attività.
+
+**Che cosa impari:** usare la conoscenza non soltanto per trovare risposte, ma per sviluppare il tuo modo di osservare. Non occorre ripetere il lavoro quando la comprensione è già sufficiente.
+
+---
+
+## Segreti svelati — Principi per imparare a osservare
+
+Accanto alle metodologie raccogliamo alcune relazioni che abbiamo riconosciuto nel lavoro e nella ricerca. Possono aiutarci a comprendere perché certi modi di operare aprono nuove possibilità.
+
+[Leggi i primi quattro principi](principi/README.md)
+
 ---
 
 ## Come cresce questa raccolta
 
 Le Golden Rules raccolgono metodologie primarie utili a chi vuole lavorare con l'intelligenza artificiale e sviluppare il proprio modo di osservare, comprendere e operare. Nascono da esperienze reali, osservazioni, acquisizioni metodologiche e principi riconosciuti nella logica del lavoro. Una regola utile può diventare una pratica oppure rivelare una relazione che prima non riuscivamo a vedere. Apre possibilità; non prescrive un rituale universale. Le persone possono proporre esperienze e correzioni, distinguendo ciò che hanno provato da ciò che immaginano possibile.
 
-Prima raccolta in italiano, 6 dicembre 2026. Tre regole tratte dalle annotazioni autoriali di Graziano Guiducci; elaborazione editoriale da far evolvere attraverso l'uso.
+Prima raccolta in italiano, 6 dicembre 2026. Le prime tre regole provengono dalle annotazioni autoriali di Graziano Guiducci; le successive sono elaborazioni metodologiche sviluppate con l'AI, aperte al riesame e all'esercizio.
 
 Progetto di [Graziano Guiducci — MAIOS](https://maios.it/).
