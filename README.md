@@ -30,12 +30,26 @@ Quando si libera un momento, porta all'AI una di queste annotazioni insieme al s
 
 **Che cosa ottieni:** le intuizioni non rimangono isolate; possono diventare conoscenze, modi di lavorare e capacità da sviluppare insieme all'AI. La conoscenza accumulata può migliorare la comprensione del contesto e delle ragioni delle scelte.
 
+### 03. Ritrova il punto di comprensione, non soltanto il risultato
+
+**Occhi del Drago — continuità del pensiero e del lavoro**
+
+Quando riprendi un lavoro, non accontentarti di ricordare che cosa hai fatto. Cerca di ritrovare il modo in cui eri arrivato a comprendere ciò che stavi facendo: quali osservazioni ti avevano fatto cambiare prospettiva, quali informazioni erano diventate importanti e perché avevi scelto quel metodo.
+
+Durante il lavoro, conserva le conoscenze e le ragioni che ti permetteranno di ritrovare quel punto. Se cambia il tuo modo di comprendere una situazione, annota anche ciò che ha prodotto il cambiamento.
+
+**Prova oggi:** riprendi un'attività che avevi lasciato in sospeso. Prima di continuare, ricostruisci la relazione fra il risultato raggiunto, le fonti e il percorso che ti ha portato fin lì. Chiediti se osservi ancora il lavoro dalla posizione che avevi acquisito o se stai ricominciando da una comprensione precedente. Confronta ciò che hai recuperato con quello che è cambiato nel frattempo.
+
+**Che cosa impari:** mantenere la continuità del tuo pensiero mentre il lavoro evolve. Non devi ripetere ogni passaggio: devi poter ritrovare la conoscenza e il metodo che ti permettono di andare oltre.
+
+Puoi condividere questo modo di lavorare con la tua AI attraverso il [metodo Occhi del Drago](metodi/continuita-del-lavoro-ai.md).
+
 ---
 
 ## Come cresce questa raccolta
 
-Le Golden Rules derivano da esperienze reali, osservazioni e nuove acquisizioni metodologiche. Una regola utile apre possibilità; non prescrive un rituale universale. Le persone possono proporre esperienze e correzioni, distinguendo ciò che hanno provato da ciò che immaginano possibile.
+Le Golden Rules raccolgono metodologie primarie utili a chi vuole lavorare con l'intelligenza artificiale e sviluppare il proprio modo di osservare, comprendere e operare. Nascono da esperienze reali, osservazioni, acquisizioni metodologiche e principi riconosciuti nella logica del lavoro. Una regola utile può diventare una pratica oppure rivelare una relazione che prima non riuscivamo a vedere. Apre possibilità; non prescrive un rituale universale. Le persone possono proporre esperienze e correzioni, distinguendo ciò che hanno provato da ciò che immaginano possibile.
 
-Prima raccolta in italiano, 6 dicembre 2026. Due regole iniziali tratte dalle annotazioni autoriali di Graziano Guiducci; elaborazione editoriale iniziale da rivedere attraverso l'uso.
+Prima raccolta in italiano, 6 dicembre 2026. Tre regole tratte dalle annotazioni autoriali di Graziano Guiducci; elaborazione editoriale da far evolvere attraverso l'uso.
 
 Progetto di [Graziano Guiducci — MAIOS](https://maios.it/).
