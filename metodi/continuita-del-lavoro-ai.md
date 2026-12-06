@@ -8,6 +8,8 @@ Quando un lavoro evolve, non cambia soltanto il risultato. Cambia anche il nostr
 
 Riprendere un lavoro significa ritrovare quel punto di comprensione, non soltanto sapere che cosa era stato fatto. Il percorso che ci ha portati fin lì contiene il sapere necessario per andare oltre.
 
+Gli Occhi del Drago non sono un'attività da aggiungere al lavoro. Sono un modo di lavorare già pensando a quando dovremo riprenderlo, anche in un'altra conversazione o con un'altra AI: ciò che impariamo oggi può diventare il punto da cui continueremo domani.
+
 Per questo, durante il lavoro, conserva le informazioni e le fonti che hanno cambiato il tuo modo di operare: le osservazioni decisive, le ragioni delle scelte, le correzioni, il metodo che hai sviluppato e le possibilità ancora aperte. Non serve trascrivere ogni passaggio.
 
 Quando torni al lavoro, confronta ciò che hai recuperato con la situazione attuale. Se hai ritrovato il significato e il metodo, continua; se ti accorgi di avere soltanto una sintesi dei risultati, torna alle fonti che ti permettono di comprenderli. La metodologia può migliorare proprio attraverso questa esperienza.
